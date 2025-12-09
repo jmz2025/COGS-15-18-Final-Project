@@ -10,9 +10,13 @@ To read more about my COGS 15 experiment, please feel free to read my report, in
 
 Special thanks to Sean Pellicciarini and Violet Wu for helping me with troubleshooting and understanding the T-test!
 
+
 About Me:
+
 Name: June Zhang
+
 Email: jmzhang@ucsd.edu
+
 Class this is for: COGS 18
 
 
@@ -26,12 +30,17 @@ Feel free to use or reference my work (if you do, I don't know why you would... 
 This project was completed entirely in JupyterNotebooks with the pre-installed modules NumPy, PANDAS, and Scipy. 
 
 Main.ipynb
+
 The main notebook that includes my active calculations on finding the necessary data to run a T-test. The two Paired T-tests I ran are also both included in this notebook.
 
+
 Process.ipynb
+
 This notebook contains my first prototypes for this project, including attempts at using OOC instead of PANDAS and alternative functions I wrote that worked, but ultimately was scrapped for various reasons. Various labels and markdown cells are included in order to illustrate the process of creating Main.ipynb.
 
+
 COGS 15 Final Project Data.xlsx
+
 Exported data from Google Forms organized into a dataframe-able excel sheet. Before I exported this sheet, I converted the answers the participants chose into binary (1 for Profane, 0 for Not Profane).  
 
 Mojule.py 
